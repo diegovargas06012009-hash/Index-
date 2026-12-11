@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colecciones | Dulce Origen</title>
+    <meta name="description" content="Descubre las colecciones exclusivas de Dulce Origen. Historias y experiencias nacidas del mejor cacao.">
+    <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+
+<div class="cursor-glow"></div>
+
+<header class="navbar">
+    <div class="nav-container">
+        <a href="index.html" class="logo">DULCE ORIGEN</a>
+
+        <nav class="desktop-menu">
+            <a href="index.html">Inicio</a>
+            <a href="Catalogo.html">Chocolates</a>
+            <a href="colecciones.html" class="active">Colecciones</a>
+            <a href="historia.html">Nuestra historia</a>
+            <a href="merch.html">Merch</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button class="nav-icon" onclick="openSearch()" aria-label="Buscar">⌕</button>
+            <button class="nav-icon cart-trigger" onclick="openCart()" aria-label="Carrito">
+                🛒 <span id="cart-count">0</span>
+            </button>
+            <button class="menu-button" onclick="toggleMenu()" aria-label="Menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </div>
+</header>
+
+<main>
+    <section class="col-page-hero">
+        <div class="col-page-hero-inner">
+            <span class="eyebrow">DULCE ORIGEN · COLECCIONES</span>
+            <h1>Historias escritas <em>en cacao.</em></h1>
+            <p>
+                Para nosotros, una colección es más que una variedad de barras: es una guía sensorial pensada para conectar con emociones, momentos de bienestar y el placer único de lo natural.
+            </p>
+        </div>
+    </section>
+
+    <section class="col-page-intro">
+        <div class="col-page-intro-num">01</div>
+        <div>
+            <span class="eyebrow">NUESTRA FILOSOFÍA</span>
+            <h2>Cada colección es <em>un momento para recordar.</em></h2>
+            <p>
+                Agrupamos nuestras creaciones pensando en cómo disfrutas el chocolate: desde la búsqueda de intensidad pura hasta el deseo de regalar un detalle inolvidable.
+            </p>
+        </div>
+    </section>
+
+    <section class="col-page-grid" id="collections">
+        <article class="col-card">
+            <div>
+                <div class="col-card-head">
+                    <span class="col-card-num">01</span>
+                    <span class="col-card-tag">LA ESENCIA</span>
+                </div>
+                <div class="col-card-box">
+                    <span class="col-card-badge">70%–85%</span>
+                </div>
+                <h3>Origen</h3>
+                <p>
+                    Una colección dedicada al cacao fino de aroma en su forma más pura. Intensidad, carácter y matices profundos sin aditivos artificiales.
+                </p>
+            </div>
+            <a href="Catalogo.html" class="under-link">Explorar Origen <span>→</span></a>
+        </article>
+
+        <article class="col-card">
+            <div>
+                <div class="col-card-head">
+                    <span class="col-card-num">02</span>
+                    <span class="col-card-tag">EL EQUILIBRIO</span>
+                </div>
+                <div class="col-card-box">
+                    <span class="col-card-badge">AROMA</span>
+                </div>
+                <h3>Ritual</h3>
+                <p>
+                    Combinaciones suaves y notas aromáticas pensadas para acompañar tus pausas diarias, tu taza de café o tus momentos de bienestar.
+                </p>
+            </div>
+            <a href="Catalogo.html" class="under-link">Descubrir Ritual <span>→</span></a>
+        </article>
+
+        <article class="col-card">
+            <div>
+                <div class="col-card-head">
+                    <span class="col-card-num">03</span>
+                    <span class="col-card-tag">PARA COMPARTIR</span>
+                </div>
+                <div class="col-card-box">
+                    <span class="col-card-badge">GIFT BOX</span>
+                </div>
+                <h3>Momentos</h3>
+                <p>
+                    Cajas de degustación y presentaciones especiales diseñadas para regalar, celebrar logros o compartir en buena compañía.
+                </p>
+            </div>
+            <a href="Catalogo.html" class="under-link">Ver Regalos <span>→</span></a>
+        </article>
+
+        <article class="col-card">
+            <div>
+                <div class="col-card-head">
+                    <span class="col-card-num">04</span>
+                    <span class="col-card-tag">EDICIONES LIMITADAS</span>
+                </div>
+                <div class="col-card-box">
+                    <span class="col-card-badge">LOTES</span>
+                </div>
+                <h3>Signature</h3>
+                <p>
+                    Lotes exclusivos y recetas de temporada elaborados en cantidades limitadas para sorprender a los verdaderos amantes del cacao.
+                </p>
+            </div>
+            <a href="Catalogo.html" class="under-link">Descubrir Signature <span>→</span></a>
+        </article>
+    </section>
+
+    <section class="col-page-exp">
+        <div class="col-page-exp-inner">
+            <span class="eyebrow light">UNA EXPERIENCIA SENSORIAL</span>
+            <h2>Del cacao <em>a tus sentidos.</em></h2>
+            <p class="col-page-exp-sub">Queremos que abrir una caja de Dulce Origen sea una pausa consciente en tu día.</p>
+
+            <div class="col-page-steps">
+                <div class="col-page-step">
+                    <span>01</span>
+                    <h3>Elige tu origen</h3>
+                    <p>Explora porcentajes y perfiles de sabor pensados para tu estado de ánimo.</p>
+                </div>
+                <div class="col-page-step">
+                    <span>02</span>
+                    <h3>Crea tu ritual</h3>
+                    <p>Acompáñalo con tu bebida favorita y tómate un momento para saborear.</p>
+                </div>
+                <div class="col-page-step">
+                    <span>03</span>
+                    <h3>Comparte la pasión</h3>
+                    <p>Haz del buen chocolate un regalo que conecta a las personas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="col-page-cta">
+        <span class="eyebrow">¿LISTO PARA PROBAR?</span>
+        <h2>Encuentra tu <em>Dulce Origen.</em></h2>
+        <a href="Catalogo.html" class="button button-dark">Ir al catálogo completo <span>→</span></a>
+    </section>
+</main>
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-brand">
+            <div class="logo">DULCE ORIGEN</div>
+            <p>El placer del buen cacao.</p>
+        </div>
+
+        <div class="footer-column">
+            <h4>Explora</h4>
+            <a href="Catalogo.html">Chocolates</a>
+            <a href="colecciones.html">Colecciones</a>
+            <a href="merch.html">Merch</a>
+        </div>
+
+        <div class="footer-column">
+            <h4>Dulce Origen</h4>
+            <a href="historia.html">Nuestra historia</a>
+            <a href="contacto.html">Contacto</a>
+        </div>
+
+        <div class="footer-column">
+            <h4>Síguenos</h4>
+            <a href="#">Instagram</a>
+            <a href="#">TikTok</a>
+            <a href="#">Facebook</a>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <span>© 2026 Dulce Origen</span>
+        <span>Hecho con cacao</span>
+    </div>
+
+    <div class="footer-team">
+        <p>Proyecto desarrollado por: <span>Diego Vargas, Domenica Merchan, Paula Conforme, Analia Bajaña, Meilin Garcia e Scarleth Santistevan</span></p>
+    </div>
+</footer>
+
+<div class="search-overlay" id="search-overlay">
+    <button class="search-close" onclick="closeSearch()" aria-label="Cerrar">×</button>
+    <div class="search-content">
+        <span>BUSCAR EN DULCE ORIGEN</span>
+        <input type="text" id="search-input" placeholder="¿Qué estás buscando?">
+    </div>
+</div>
+
+<div class="cart-overlay" id="cart-overlay" onclick="closeCart()"></div>
+
+<aside class="cart-panel" id="cart-panel">
+    <div class="cart-header">
+        <div>
+            <span>TU PEDIDO</span>
+            <h2>Carrito</h2>
+        </div>
+        <button onclick="closeCart()" class="cart-close" aria-label="Cerrar">×</button>
+    </div>
+
+    <div class="cart-items" id="cart-items"></div>
+
+    <div class="cart-footer">
+        <div class="cart-total">
+            <span>Total</span>
+            <strong id="cart-total">$0.00</strong>
+        </div>
+        <button class="checkout-btn" onclick="checkout()">Finalizar pedido por WhatsApp</button>
+    </div>
+</aside>
+
+<script src="app.js"></script>
+
+</body>
+</html>
