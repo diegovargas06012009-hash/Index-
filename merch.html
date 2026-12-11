@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Merch | Dulce Origen</title>
+
+    <meta
+        name="description"
+        content="Descubre la colección de merch de Dulce Origen: prendas, accesorios y objetos inspirados en nuestra pasión por el cacao."
+    >
+
+    <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        
+         <nav class="desktop-menu">
+         <a href="index.html">Inicio</a>
+         <a href="Catalogo.html">Chocolates</a>       
+         <a href="colecciones.html">Colecciones</a>
+         <a href="historia.html">Nuestra historia</a>
+         <a href="merch.html" class="active">Merch</a>
+         <a href="contacto.html">Contacto</a>
+    </nav>
+
+        <div class="nav-actions">
+
+            <button
+                class="nav-icon"
+                onclick="openSearch()"
+                aria-label="Buscar"
+            >
+                ⌕
+            </button>
+
+            <button
+                class="nav-icon cart-button"
+                onclick="openCart()"
+                aria-label="Carrito"
+            >
+                ♡
+                <span id="cart-count">0</span>
+            </button>
+
+            <button
+                class="menu-button"
+                onclick="toggleMenu()"
+                aria-label="Abrir menú"
+            >
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+
+    </header>
+
+    <div class="mobile-menu" id="mobile-menu">
+
+        <a href="index.html">Inicio</a>
+
+        <a href="Catalogo.html">Chocolates</a>
+
+        <a href="colecciones.html">Colecciones</a>
+
+        <a href="historia.html">Nuestra historia</a>
+
+        <a href="merch.html">Merch</a>
+
+        <a href="contacto.html">Contacto</a>
+
+    </div>
+
+
+    <main>
+
+        <section class="merch-hero">
+
+            <div class="merch-hero-content">
+
+                <span class="eyebrow">
+                    Dulce Origen · MERCH
+                </span>
+
+                <h1>
+                    Lleva el
+                    <em>cacao</em>
+                    contigo.
+                </h1>
+
+                <p>
+                    Una colección creada para quienes quieren llevar
+                    la esencia más allá del chocolate.
+                </p>
+
+                <a href="#merch-productos" class="merch-hero-button">
+                    Explorar colección
+                </a>
+
+            </div>
+
+            <div class="merch-hero-visual">
+
+                <div class="merch-circle"></div><img src="assets/Llavero de chocolate Dulce Origen.png"></div>
+                <span class="merch-floating-text">
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <section class="merch-intro">
+
+            <div class="merch-intro-number">
+                 01
+            </div>
+
+            <div class="merch-intro-content">
+
+                <span class="section-label">
+                    MÁS QUE MERCH
+                </span>
+
+                <h2>
+                    Una forma de
+                    <em>vivir Alma.</em>
+                </h2>
+
+                <p>
+                    Diseñamos cada pieza pensando en la misma filosofía
+                    que acompaña nuestros chocolates: simple, auténtica,
+                    cálida y hecha para disfrutar.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <section
+            class="merch-products"
+            id="merch-productos"
+        >
+
+            <div class="merch-section-heading">
+
+                <div>
+
+                    <span class="">
+                        COLECCIÓN 01
+                    </span>
+
+                    <h2>
+                            Origen
+                        <em>Essentials</em>
+                    </h2>
+
+                </div>
+
+                <p>
+                    Piezas esenciales para acompañarte
+                    todos los días.
+                </p>
+
+            </div>
+
+
+            <div class="merch-grid">
+
+
+                <article class="merch-card">
+
+                 <div class="merch-product-visual"><img src="assets/Cojín Dulce Origen Chocolates.png">           
+
+                        
+                         </span>
+                          <span>
+
+                          </span>
+
+
+                    </div>
+
+                    <div class="merch-product-info">
+
+                        <div>
+                            <span class="merch-category">
+                                ROPA
+                            </span>
+
+                            <h3>
+                                Cocoa Comfort
+                            </h3>
+
+                        </div>
+
+                        <strong>
+                            $6.50
+                        </strong>
+
+                    </div>
+
+                    <button
+                        class="merch-add"
+                        onclick="addToCart('Camiseta Alma Cream', 18)"
+                    >
+                        Añadir al carrito
+                    </button>
+
+                </article>
+
+
+                <article class="merch-card">
+
+                    <div class="merch-product"><img src="assets/Funda de teléfono estilo chocolate artesanal.png">
+
+                        <span class="merch-product-logo">
+                        
+                        </span>
+
+                        <span class="merch-product-tag">
+                        </span>
+
+                    </div>
+
+                    <div class="merch-product-info">
+
+                        <div>
+
+                            <span class="merch-category">
+                                ROPA
+                            </span>
+
+                            <h3>
+                                Choco Case Signature
+                            </h3>
+
+                        </div>
+
+                        <strong>
+                            $7.00
+                        </strong>
+
+                    </div>
+
+                    <button
+                        class="merch-add"
+                        onclick="addToCart('Camiseta Cacao', 20)"
+                    >
+                        Añadir al carrito
+                    </button>
+
+                </article>
+
+
+                <article class="merch-card">
+
+                    <div class="">
+
+                        <div class><img src="assets/Pañuelo de seda Dulce Origen.png"></div>
+
+
+                        <span class="cap-logo">
+                            
+                        </span>
+
+                        <span class="merch-product-tag">
+                            
+                        </span>
+
+                    </div>
+
+                    <div class="merch-product-info">
+
+                        <div>
+
+                            <span class="merch-category">
+                                ACCESORIOS
+                            </span>
+
+                            <h3>
+                                Cocoa Silk
+                            </h3>
+
+                        </div>
+
+                        <strong>
+                            $7.50
+                        </strong>
+
+                    </div>
+
+                    <button
+                        class="merch-add"
+                        onclick="addToCart('Silk', 15)"
+                    >
+                        Añadir al carrito
+                    </button>
+
+                </article>
+
+
+                <article class="merch-card">
+
+
+
+                      <div class="merch-product-visual merch-tote">
+
+                        <div class><img src="assets/Separador de chocolate Dulce Origen.png">
+
+                            
+
+                            <div class="tote-logo">
+                            </div>
+
+                        </div>
+
+                        <span class="merch-product-tag">
+                            DAILY
+                        </span>
+
+                    </div>
+
+                    <div class="merch-product-info">
+
+                        <div>
+
+                            <span class="merch-category">
+                                ACCESORIOS
+                            </span>
+
+                            <h3>
+                                Origen Pages
+                            </h3>
+
+                        </div>
+
+                        <strong>
+                            $3.50
+                        </strong>
+
+                    </div>
+
+                    <button
+                        class="merch-add"
+                        onclick="addToCart('Pages', 12)"
+                    >
+                        Añadir al carrito
+                    </button>
+
+                </article>
+
+
+                <article class="merch-card">
+
+                    <div class="merch-product-visual merch-mug">
+
+                        <div class><img src="assets/Image_812cys812cys812c (2).png">
+
+                        </div>
+
+                        <span class="merch-product-tag">
+                            RITUAL
+                        </span>
+
+                    </div>
+
+                    <div class="merch-product-info">
+
+                        <div>
+
+                            <span class="merch-category">
+                                HOGAR
+                            </span>
+
+                            <h3>
+                                Medias Choco Style
+                            </h3>
+
+                        </div>
+
+                        <strong>
+                            $1.50
+                        </strong>
+
+                    </div>
+
+                    <button
+                        class="merch-add"
+                        onclick="addToCart('', 14)"
+                    >
+                        Añadir al carrito
+                    </button>
+
+                </article>
+
+
+                <article class="merch-card">
+
+                    <div class="merch-product-visual merch-notebook">
+
+                        <div class><img src="assets/Image_812cys812cys812c (1).png">
+
+                        </div>
+
+                        <span class="merch-product-tag">
+                            STUDIO
+                        </span>
+
+                    </div>
+
+                    <div class="merch-product-info">
+
+                        <div>
+
+                            <span class="merch-category">
+                                PAPELERÍA
+                            </span>
+
+                            <h3>
+                        Libreta Chocolate Bar
+                            </h3>
+
+                        </div>
+
+                        <strong>
+                            $2.00
+                        </strong>
+
+                    </div>
+
+                    <button
+                        class="merch-add"
+                        onclick="addToCart('Cuaderno Alma', 10)"
+                    >
+                        Añadir al carrito
+                    </button>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <section class="merch-special">
+
+            <div class="merch-special-visual">
+
+                <div class><img src="assets/Image1b6g691b6g691b6g (2).png">
+
+                </div>
+
+            </div>
+
+            <div class="merch-special-content">
+
+                <span class="section-label">
+                    EDICIÓN ESPECIAL
+                </span>
+
+                <h2>
+                    El ritual
+                    <em>del cacao.</em>
+                </h2>
+
+                <p>
+                    Una selección especial de piezas pensadas
+                    para acompañar esos pequeños momentos que
+                    hacen especial cada día.
+                </p>
+
+                <a
+                    href="Catalogo.html"
+                    class="merch-special-button"
+                >
+                    Ver chocolates
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <section class="merch-cta">
+
+            <span class="section-label">
+                Dulce Origen  
+            </span>
+
+            <h2>
+                Hecho para
+                <em>quedarse.</em>
+            </h2>
+
+            <p>
+                Descubre piezas que cuentan la misma historia
+                que nuestro chocolate.
+            </p>
+
+            <a
+                href="contacto.html"
+                class="merch-cta-button"
+            >
+                Contáctanos
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <footer class="footer">
+
+        <div class="footer-brand">
+
+            <a href="index.html" class="logo">
+                <span class="logo-main">Dulce</span>
+                <span class="logo-sub">Origen</span>
+            </a>
+
+            <p>
+                El placer del buen cacao.
+            </p>
+
+        </div>
+
+        <div class="footer-links">
+
+            <a href="Catalogo.html">
+                Chocolates
+            </a>
+
+            <a href="colecciones.html">
+                Colecciones
+            </a>
+
+            <a href="historia.html">
+                Nuestra historia
+            </a>
+
+            <a href="merch.html">
+                Merch
+            </a>
+
+            <a href="contacto.html">
+                Contacto
+            </a>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <span>
+                © 2026
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <div
+        class="search-overlay"
+        id="search-overlay"
+    >
+
+        <button
+            class="search-close"
+            onclick="closeSearch()"
+        >
+            ×
+        </button>
+
+        <div class="search-box">
+
+            <span>
+                BUSCAR
+            </span>
+
+            <input
+                type="text"
+                id="search-input"
+                placeholder="¿Qué estás buscando?"
+                autocomplete="off"
+            >
+
+        </div>
+
+    </div>
+
+
+    <div
+        class="cart-overlay"
+        id="cart-overlay"
+        onclick="closeCart()"
+    ></div>
+
+    <aside
+        class="cart-panel"
+        id="cart-panel"
+    >
+
+        <div class="cart-header">
+
+            <h2>
+                Tu carrito
+            </h2>
+
+            <button
+                onclick="closeCart()"
+            >
+                ×
+            </button>
+
+        </div>
+
+        <div
+            class="cart-items"
+            id="cart-items"
+        ></div>
+
+        <div class="cart-footer">
+
+            <div class="cart-total-row">
+
+                <span>
+                    Total
+                </span>
+
+                <strong id="cart-total">
+                    $0.00
+                </strong>
+
+            </div>
+
+            <button
+                class="checkout-button"
+                onclick="checkout()"
+            >
+                Comprar por WhatsApp
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <script src="app.js"></script>
+
+</body>
+</html>
+<div class="footer-team">
+    <p>Proyecto desarrollado por: <span>Diego Vargas, Domenica Merchan, Paula Conforme, Analia Bajaña, Meilin Garcia e Scarleth Santistevan</span></p>
